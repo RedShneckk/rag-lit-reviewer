@@ -1,0 +1,4 @@
+.dropzone.dragover {
+  border-color: rgb(148 163 184);
+  background: rgba(30, 41, 59, 0.35);
+}
